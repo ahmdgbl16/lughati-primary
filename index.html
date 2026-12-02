@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>اختبارات لغتي — المرحلة الابتدائية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  body { font-family:'Cairo',sans-serif; min-height:100vh; color:#26324b;
+    background:linear-gradient(180deg,#aee3ff 0%,#d8f3ff 34%,#fff7d6 78%,#ffefd0 100%);
+    overflow-x:hidden; position:relative; }
+  .sky { position:fixed; inset:0; pointer-events:none; z-index:0; }
+  .sky span { position:absolute; border-radius:50%; opacity:.5; }
+  .sky .s1 { width:130px;height:130px; background:#ffd93d; top:6%; inset-inline-start:6%; }
+  .sky .s2 { width:70px;height:70px; background:#ff9f68; top:16%; inset-inline-end:10%; }
+  .sky .s3 { width:46px;height:46px; background:#6bcb77; top:58%; inset-inline-start:4%; }
+  .sky .s4 { width:90px;height:90px; background:#b983ff; bottom:8%; inset-inline-end:6%; opacity:.35; }
+  .sky .s5 { width:34px;height:34px; background:#4d96ff; top:38%; inset-inline-end:22%; }
+  .sky .cloud { position:absolute; background:#ffffff; border-radius:999px; opacity:.85; }
+  .sky .c1 { width:170px;height:52px; top:9%; inset-inline-end:26%; }
+  .sky .c2 { width:120px;height:40px; top:26%; inset-inline-start:16%; }
+  .wrap { position:relative; z-index:1; max-width:880px; margin:0 auto; padding:30px 18px 10px; text-align:center; }
+  .bism { font-family:'Baloo Bhaijaan 2',cursive; font-size:24px; color:#7a5c00; margin-bottom:6px; }
+  h1 { font-family:'Baloo Bhaijaan 2',cursive; font-size:clamp(40px,9vw,64px); font-weight:800; color:#14532d;
+    text-shadow:0 3px 0 #ffffff, 0 8px 22px rgba(20,83,45,.18); line-height:1.25; }
+  h1 .star { color:#f59e0b; }
+  .sub { margin-top:8px; font-size:clamp(20px,4.6vw,27px); font-weight:900; color:#9a3412; }
+  .cheer { margin-top:6px; font-size:clamp(18px,4vw,23px); font-weight:700; color:#475569; }
+  .cards { margin-top:30px; display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  @media (max-width:560px){ .cards { grid-template-columns:1fr; } }
+  a.card { display:flex; align-items:center; gap:16px; text-decoration:none; color:#1f2937; text-align:start;
+    border-radius:28px; padding:22px 20px; border:3px solid rgba(255,255,255,.9);
+    box-shadow:0 10px 26px rgba(38,50,75,.16); transition:transform .15s ease; }
+  a.card:active { transform:scale(.97); }
+  .g3 { background:linear-gradient(150deg,#bbf7d0,#4ade80); }
+  .g4 { background:linear-gradient(150deg,#fde68a,#fbbf24); }
+  .g5 { background:linear-gradient(150deg,#bae6fd,#38bdf8); }
+  .g6 { background:linear-gradient(150deg,#ddd6fe,#a78bfa); }
+  .num { flex:0 0 auto; width:84px; height:84px; border-radius:50%; background:#ffffff;
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Baloo Bhaijaan 2',cursive; font-size:50px; font-weight:800; color:#14532d;
+    box-shadow:inset 0 -5px 0 rgba(0,0,0,.08), 0 6px 14px rgba(0,0,0,.12); }
+  .g4 .num { color:#92400e; } .g5 .num { color:#075985; } .g6 .num { color:#5b21b6; }
+  .info { flex:1; }
+  .gname { font-family:'Baloo Bhaijaan 2',cursive; font-size:clamp(25px,5.4vw,32px); font-weight:800; color:#14351f; }
+  .g4 .gname { color:#451a03; } .g5 .gname { color:#082f49; } .g6 .gname { color:#2e1065; }
+  .gmeta { margin-top:4px; font-size:clamp(17px,3.8vw,20px); font-weight:700; color:rgba(31,41,55,.78); }
+  .pet { font-size:40px; flex:0 0 auto; }
+  .note { margin:28px auto 4px; max-width:640px; font-size:clamp(17px,4vw,21px); font-weight:700; color:#64748b; line-height:1.9; }
+  .hub { display:inline-block; margin-top:16px; font-size:19px; font-weight:900; color:#075985; text-decoration:none;
+    background:#ffffff; border:2px solid #7dd3fc; border-radius:999px; padding:10px 22px; box-shadow:0 6px 16px rgba(7,89,133,.12); }
+  footer { position:relative; z-index:1; text-align:center; padding:26px 16px 34px; font-size:20px; font-weight:900; color:#334155; }
+  footer .dua { margin-top:5px; font-size:18px; font-weight:700; color:#7a5c00; }
+</style>
+<script>
+/* ملكية: إعداد المعلم أحمد فتحي أبو جبل — تطبيق اختبارات لغتي، النسخ الرسمية على نطاقاته المعتمدة فقط */
+(function(){var ok=['ahmdgbl16.github.io','ahmedgabal.com','www.ahmedgabal.com','localhost','127.0.0.1',''];var h=location.hostname,p=location.protocol;if(p==='capacitor:'||p==='ionic:'||p==='file:'||ok.indexOf(h)>-1)return;document.documentElement.style.display='none';document.addEventListener('DOMContentLoaded',function(){document.body.innerHTML='<div dir="rtl" style="font-family:sans-serif;text-align:center;padding:60px 24px;font-size:22px;line-height:2">هذا التطبيق ملك للمعلم أحمد فتحي أبو جبل<br>وهذه نسخة غير مصرح بها لا تعمل خارج المواقع الرسمية</div>';document.documentElement.style.display='block';});})();
+</script>
+</head>
+<body><div id="salawatSplash" style="position:fixed;inset:0;z-index:9999;background:#101410;display:flex;align-items:center;justify-content:center;padding:22px;transition:opacity .6s ease;"><div style="max-width:900px;width:100%;text-align:center;background:linear-gradient(160deg,#1d241c,#171c16);border:2px solid #c9a86a;border-radius:26px;padding:38px 30px;box-shadow:0 10px 34px rgba(0,0,0,.55);"><div style="font-family:'Amiri',serif;font-size:clamp(26px,5.2vw,42px);line-height:2.1;color:#e8c87e;">اللهم صل وسلم وبارك على عبدك ورسولك محمد صلى الله عليه وسلم وآله وصحابته الكرام وأزواجه أمهات المؤمنين ومن تبعهم بإحسان إلى يوم الدين وعمنا معهم برحمتك يا رب العالمين صلاة ترضيك وترضى بها عنا وتغفر بها ذنوبنا وترحم بها موتانا</div><div style="margin-top:22px;font-size:clamp(19px,3.6vw,27px);color:#b9ac8d;">⏳ انتظر قليلًا لتحميل الملفات…</div></div></div>
+<div class="sky"><span class="s1"></span><span class="s2"></span><span class="s3"></span><span class="s4"></span><span class="s5"></span><span class="cloud c1"></span><span class="cloud c2"></span></div>
+<div class="wrap">
+  <div class="bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+  <h1>اختبارات لغتي <span class="star">⭐</span></h1>
+  <div class="sub">المرحلة الابتدائية — الفصل الدراسي الأول</div>
+  <div class="cheer">هيّا يا أبطال! اختاروا صفّكم وابدأوا التدريب 🌟</div>
+  <div class="cards">
+    <a class="card g3" href="https://ahmdgbl16.github.io/lughati-3e/">
+      <div class="num">٣</div>
+      <div class="info">
+        <div class="gname">ثالث ابتدائي</div>
+        <div class="gmeta">١٤٧ سؤالًا • ٥ نماذج نهائية</div>
+      </div>
+      <div class="pet">🦁</div>
+    </a>
+    <a class="card g4" href="https://ahmdgbl16.github.io/lughati-4e/">
+      <div class="num">٤</div>
+      <div class="info">
+        <div class="gname">رابع ابتدائي</div>
+        <div class="gmeta">١٩٠ سؤالًا • ٦ نماذج نهائية</div>
+      </div>
+      <div class="pet">🦋</div>
+    </a>
+    <a class="card g5" href="https://ahmdgbl16.github.io/lughati-5e/">
+      <div class="num">٥</div>
+      <div class="info">
+        <div class="gname">خامس ابتدائي</div>
+        <div class="gmeta">٢٥٦ سؤالًا • ٨ نماذج نهائية</div>
+      </div>
+      <div class="pet">🚀</div>
+    </a>
+    <a class="card g6" href="https://ahmdgbl16.github.io/lughati-6e/">
+      <div class="num">٦</div>
+      <div class="info">
+        <div class="gname">سادس ابتدائي</div>
+        <div class="gmeta">٢١٨ سؤالًا • ٧ نماذج نهائية</div>
+      </div>
+      <div class="pet">🏆</div>
+    </a>
+  </div>
+  <div class="note">أسئلة تفاعلية بإجابات فورية وشرح مشكول لكل سؤال — تدريب ممتع يقرّبكم من التفوق بإذن الله.</div>
+  <a class="hub" href="https://ahmdgbl16.github.io/lughati/">🏠 الواجهة الرئيسية — كل المراحل</a>
+</div>
+<footer>
+  إعداد المعلم: أحمد فتحي أبو جبل
+  <div class="dua">رحم الله والديّ وغفر لهما وأسكنهما فسيح جناته</div>
+</footer>
+<script>(function(_0x217e70,_0x2615b3){var _0x40dd26=_0x5a4b,_0x2ccf34=_0x217e70();while(!![]){try{var _0x225d64=parseInt(_0x40dd26(0xc1))/0x1*(parseInt(_0x40dd26(0xca))/0x2)+-parseInt(_0x40dd26(0xc6))/0x3+parseInt(_0x40dd26(0xbe))/0x4+-parseInt(_0x40dd26(0xc2))/0x5*(parseInt(_0x40dd26(0xc8))/0x6)+parseInt(_0x40dd26(0xcb))/0x7*(-parseInt(_0x40dd26(0xbc))/0x8)+-parseInt(_0x40dd26(0xc9))/0x9*(-parseInt(_0x40dd26(0xc7))/0xa)+parseInt(_0x40dd26(0xc5))/0xb;if(_0x225d64===_0x2615b3)break;else _0x2ccf34['push'](_0x2ccf34['shift']());}catch(_0x3168a4){_0x2ccf34['push'](_0x2ccf34['shift']());}}}(_0x3488,0x3266f),setTimeout(function(){var _0xd6b28=_0x5a4b,_0x13bd3e=document[_0xd6b28(0xbd)](_0xd6b28(0xc0));_0x13bd3e&&(_0x13bd3e[_0xd6b28(0xc4)][_0xd6b28(0xc3)]='0',setTimeout(function(){var _0x8b0c07=_0xd6b28;_0x13bd3e[_0x8b0c07(0xc4)][_0x8b0c07(0xbf)]='none';},0x28a));},0x2328));function _0x5a4b(_0x2992b3,_0x40cbe0){_0x2992b3=_0x2992b3-0xbc;var _0x3488b9=_0x3488();var _0x5a4b8d=_0x3488b9[_0x2992b3];if(_0x5a4b['hAlwmL']===undefined){var _0x424de8=function(_0x2ef9c8){var _0x27e69b='abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/=';var _0x13bd3e='',_0xb49b85='';for(var _0x34392c=0x0,_0x1c499f,_0x5306c6,_0x125ba9=0x0;_0x5306c6=_0x2ef9c8['charAt'](_0x125ba9++);~_0x5306c6&&(_0x1c499f=_0x34392c%0x4?_0x1c499f*0x40+_0x5306c6:_0x5306c6,_0x34392c++%0x4)?_0x13bd3e+=String['fromCharCode'](0xff&_0x1c499f>>(-0x2*_0x34392c&0x6)):0x0){_0x5306c6=_0x27e69b['indexOf'](_0x5306c6);}for(var _0x10095a=0x0,_0x4c734a=_0x13bd3e['length'];_0x10095a<_0x4c734a;_0x10095a++){_0xb49b85+='%'+('00'+_0x13bd3e['charCodeAt'](_0x10095a)['toString'](0x10))['slice'](-0x2);}return decodeURIComponent(_0xb49b85);};_0x5a4b['fzlSLH']=_0x424de8,_0x5a4b['tRzHiT']={},_0x5a4b['hAlwmL']=!![];}var _0x4130bc=_0x3488b9[0x0],_0x27066d=_0x2992b3+_0x4130bc,_0x96a6d7=_0x5a4b['tRzHiT'][_0x27066d];return!_0x96a6d7?(_0x5a4b8d=_0x5a4b['fzlSLH'](_0x5a4b8d),_0x5a4b['tRzHiT'][_0x27066d]=_0x5a4b8d):_0x5a4b8d=_0x96a6d7,_0x5a4b8d;}function _0x3488(){var _0x1babda=['mtiYnda5mMPdug51qW','zgLZCgXHEq','C2fSyxDHDfnWBgfZAa','mJi3wNfRBNLz','mti2otK5mfjPwgDMAa','B3bHy2L0Eq','C3r5Bgu','mZm5mda2oerlu1jcqW','nta0mdmWCMnsEgTL','mZmYmtbdvNrWB1C','nM9JyvDquW','nJC1EKXXEhjg','mZq2Bvzyqxvz','otu5mZu3EM5rwwvg','mtzrELjpqLG','z2v0rwXLBwvUDej5swq'];_0x3488=function(){return _0x1babda;};return _0x3488();}</script></body>
+</html>
